@@ -1,0 +1,39 @@
+.storybook-input {
+  display: inline-block;
+  width: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+.storybook-input:focus {
+  border-color: #555ab9;
+  box-shadow: 0 0 0 3px rgba(85, 90, 185, 0.1);
+}
+
+.storybook-input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.storybook-input--sm {
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.storybook-input--md {
+  padding: 10px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.storybook-input--lg {
+  padding: 12px 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
